@@ -1,6 +1,4 @@
-![Tommy Bi at Boston College. A line chart turns into a game of bricks and a bouncing ball.](header.svg)
-
-My projects range from exploring workplace safety records to figuring out how to get four in a row.
+My name is Sichao (Tommy) Bi, and I am a senior studying Finance, Business Analytics, and Data Science at Boston College.
 
 ### Workplace safety research
 
