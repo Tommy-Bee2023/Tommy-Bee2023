@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="246" viewBox="0 0 1120 246" role="img" aria-labelledby="title desc">
+<title id="title">Tommy Bi · Boston College</title>
+<desc id="desc">A turquoise line chart turns into the path of a ball in a brick game.</desc>
+<defs>
+<linearGradient id="bg"><stop stop-color="#101e39"/><stop offset="1" stop-color="#172c50"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.35" fill="#9fc1ed" opacity=".19"/></pattern>
+</defs>
+<rect width="1120" height="246" rx="18" fill="url(#bg)"/>
+<rect x="480" width="620" height="246" fill="url(#grid)"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="52" y="59" fill="#92e5ce" font-size="17" font-weight="bold" letter-spacing="3.3">BOSTON COLLEGE</text>
+<text x="48" y="146" fill="#f8fbff" font-size="85" font-weight="bold" letter-spacing="-3">Tommy Bi</text>
+<text x="52" y="197" fill="#ccd9f5" font-size="25">Data science &amp; game development</text>
+</g>
+<g fill="#3b6095" opacity=".57"><rect x="524" y="167" width="27" height="38" rx="3"/><rect x="575" y="123" width="27" height="82" rx="3"/><rect x="626" y="141" width="27" height="64" rx="3"/><rect x="677" y="87" width="27" height="118" rx="3"/><rect x="728" y="114" width="27" height="91" rx="3"/><rect x="779" y="63" width="27" height="142" rx="3"/></g>
+<path d="M537 167 L588 123 L639 141 L690 87 L741 114 L792 63" fill="none" stroke="#8be5d1" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="537" cy="167" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/><circle cx="588" cy="123" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/><circle cx="639" cy="141" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/><circle cx="690" cy="87" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/><circle cx="741" cy="114" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/><circle cx="792" cy="63" r="6" stroke="#8be5d1" stroke-width="3" fill="#142846"/>
+<path d="M800 71 L923 195 L974 142" fill="none" stroke="#ffd98b" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 10"/>
+<rect x="871" y="198" width="104" height="10" rx="5" fill="#e2ebff"/>
+<circle cx="980" cy="136" r="9" fill="#ffdb8a"/>
+<rect x="893" y="41" width="32" height="16" rx="2" fill="#9da7ff" opacity="1"/><rect x="930" y="41" width="32" height="16" rx="2" fill="#9da7ff" opacity="1"/><rect x="967" y="41" width="32" height="16" rx="2" fill="#9da7ff" opacity="1"/><rect x="1004" y="41" width="32" height="16" rx="2" fill="#9da7ff" opacity="1"/><rect x="1041" y="41" width="32" height="16" rx="2" fill="#9da7ff" opacity="1"/>
+<rect x="893" y="63" width="32" height="16" rx="2" fill="#6c89ef" opacity="1"/><rect x="930" y="63" width="32" height="16" rx="2" fill="#6c89ef" opacity="1"/><rect x="967" y="63" width="32" height="16" rx="2" fill="#6c89ef" opacity="1"/><rect x="1004" y="63" width="32" height="16" rx="2" fill="#6c89ef" opacity="1"/><rect x="1041" y="63" width="32" height="16" rx="2" fill="#6c89ef" opacity="1"/>
+<rect x="893" y="85" width="32" height="16" rx="2" fill="#56c6c0" opacity="1"/><rect x="930" y="85" width="32" height="16" rx="2" fill="#56c6c0" opacity="0.1"/><rect x="967" y="85" width="32" height="16" rx="2" fill="#56c6c0" opacity="1"/><rect x="1004" y="85" width="32" height="16" rx="2" fill="#56c6c0" opacity="1"/><rect x="1041" y="85" width="32" height="16" rx="2" fill="#56c6c0" opacity="1"/>
+<rect x="893" y="107" width="32" height="16" rx="2" fill="#92e5ce" opacity="0.1"/><rect x="930" y="107" width="32" height="16" rx="2" fill="#92e5ce" opacity="0.1"/><rect x="967" y="107" width="32" height="16" rx="2" fill="#92e5ce" opacity="0.1"/><rect x="1004" y="107" width="32" height="16" rx="2" fill="#92e5ce" opacity="1"/><rect x="1041" y="107" width="32" height="16" rx="2" fill="#92e5ce" opacity="1"/>
+</svg>
