@@ -6,6 +6,10 @@ For our [Boston College capstone](https://github.com/OSHA-Violation/OSHA_Main), 
 
 **[Explore the dashboard ↗](https://tommybi.shinyapps.io/DSCapstone/)** &nbsp; · &nbsp; [Read the R code](https://github.com/OSHA-Violation/OSHA_Main/blob/main/dashboard/OSHA_dashboard.R) &nbsp; · &nbsp; [Browse the models](https://github.com/OSHA-Violation/OSHA_Main/tree/main/models)
 
+### Courses and careers
+
+For our [O*NET project](https://github.com/Tommy-Bee2023/ONET), we built a Shiny app that matches Boston College business courses to tasks across 894 occupations. Try Data Visualization to see why teaching with charts comes up alongside programming. [Read our report](https://github.com/Tommy-Bee2023/ONET/blob/main/Group6_Final_Report.pdf).
+
 ### Game projects
 
 | Java | Python | JavaScript |
